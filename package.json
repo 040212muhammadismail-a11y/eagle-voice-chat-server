@@ -1,0 +1,12 @@
+{
+  "name": "eagle-voice-chat-signalling",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small HTTPS-proxied WebRTC signalling service for Eagle Voice Chat",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
